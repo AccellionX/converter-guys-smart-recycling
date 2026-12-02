@@ -1,0 +1,31 @@
+{
+  "name": "Converter Guys Smart Recycling",
+  "short_name": "Converter Guys",
+  "description": "Identify catalytic converters, get simulated quotes, schedule pickup or mail-in, and manage recycling orders.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8edf2",
+  "theme_color": "#1a2b36",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

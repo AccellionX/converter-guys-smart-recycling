@@ -1,0 +1,248 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-heading: var(--font-heading);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-copper: var(--copper);
+  --color-copper-foreground: var(--copper-foreground);
+  --color-steel: var(--steel);
+  --color-steel-foreground: var(--steel-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* Cool industrial steel — not cream, not purple SaaS */
+  --background: #e8edf2;
+  --foreground: #152028;
+  --card: #f5f7fa;
+  --card-foreground: #152028;
+  --popover: #f7f9fb;
+  --popover-foreground: #152028;
+  --primary: #1a2b36;
+  --primary-foreground: #f3f6f8;
+  --secondary: #d5dde6;
+  --secondary-foreground: #1a2b36;
+  --muted: #dce3ea;
+  --muted-foreground: #5a6b78;
+  --accent: #c47a3a;
+  --accent-foreground: #1a1208;
+  --destructive: #b42318;
+  --border: #c5d0db;
+  --input: #c5d0db;
+  --ring: #c47a3a;
+  --copper: #c47a3a;
+  --copper-foreground: #fff8f0;
+  --steel: #3d5a6c;
+  --steel-foreground: #eef4f8;
+  --success: #2f6b4f;
+  --success-foreground: #ecf8f1;
+  --warning: #b7791f;
+  --chart-1: #c47a3a;
+  --chart-2: #3d5a6c;
+  --chart-3: #8a9aab;
+  --chart-4: #2f6b4f;
+  --chart-5: #1a2b36;
+  --radius: 0.75rem;
+  --sidebar: #f0f3f7;
+  --sidebar-foreground: #152028;
+  --sidebar-primary: #c47a3a;
+  --sidebar-primary-foreground: #fff8f0;
+  --sidebar-accent: #dce3ea;
+  --sidebar-accent-foreground: #1a2b36;
+  --sidebar-border: #c5d0db;
+  --sidebar-ring: #c47a3a;
+}
+
+.dark {
+  --background: #0f161c;
+  --foreground: #e8eef3;
+  --card: #172229;
+  --card-foreground: #e8eef3;
+  --popover: #172229;
+  --popover-foreground: #e8eef3;
+  --primary: #e8eef3;
+  --primary-foreground: #121a20;
+  --secondary: #24313a;
+  --secondary-foreground: #e8eef3;
+  --muted: #24313a;
+  --muted-foreground: #9aadb9;
+  --accent: #d4924a;
+  --accent-foreground: #1a1208;
+  --destructive: #f07060;
+  --border: rgb(255 255 255 / 12%);
+  --input: rgb(255 255 255 / 14%);
+  --ring: #d4924a;
+  --copper: #d4924a;
+  --copper-foreground: #1a1208;
+  --steel: #6f8fa3;
+  --steel-foreground: #0f161c;
+  --success: #4fa87a;
+  --success-foreground: #0d1a14;
+  --warning: #e0a84a;
+  --chart-1: #d4924a;
+  --chart-2: #6f8fa3;
+  --chart-3: #9aadb9;
+  --chart-4: #4fa87a;
+  --chart-5: #e8eef3;
+  --sidebar: #172229;
+  --sidebar-foreground: #e8eef3;
+  --sidebar-primary: #d4924a;
+  --sidebar-primary-foreground: #1a1208;
+  --sidebar-accent: #24313a;
+  --sidebar-accent-foreground: #e8eef3;
+  --sidebar-border: rgb(255 255 255 / 12%);
+  --sidebar-ring: #d4924a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans scroll-smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(ellipse 120% 80% at 10% -20%, rgb(196 122 58 / 14%), transparent 55%),
+      radial-gradient(ellipse 90% 60% at 100% 0%, rgb(61 90 108 / 12%), transparent 50%),
+      linear-gradient(180deg, #eef2f6 0%, #e4eaef 45%, #dde4eb 100%);
+    background-attachment: fixed;
+    min-height: 100dvh;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-heading {
+    font-family: var(--font-heading), var(--font-sans), sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .metal-panel {
+    background:
+      linear-gradient(145deg, rgb(255 255 255 / 72%), rgb(245 247 250 / 88%)),
+      repeating-linear-gradient(
+        -18deg,
+        transparent,
+        transparent 11px,
+        rgb(61 90 108 / 3%) 11px,
+        rgb(61 90 108 / 3%) 12px
+      );
+    border: 1px solid rgb(197 208 219 / 80%);
+    box-shadow:
+      0 1px 0 rgb(255 255 255 / 70%) inset,
+      0 12px 40px rgb(21 32 40 / 6%);
+  }
+
+  .copper-glow {
+    box-shadow: 0 10px 30px rgb(196 122 58 / 28%);
+  }
+
+  .safe-bottom {
+    padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes scan-line {
+  0% {
+    transform: translateY(-10%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(220%);
+    opacity: 0;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.25);
+    opacity: 0;
+  }
+}
+
+.scan-line {
+  animation: scan-line 2.2s ease-in-out infinite;
+}
+
+.pulse-ring {
+  animation: pulse-ring 1.6s ease-out infinite;
+}
